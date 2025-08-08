@@ -1,0 +1,78 @@
+.about-page{
+    height: fit-content;
+    background-color: black;
+}
+.text {
+	text-transform: uppercase;
+
+	background: linear-gradient(to right, #30CFD0 0%, #330867 100%);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	
+}
+.about-page h1{
+    color: grey;
+}
+.iconss{
+    display: inline;
+    border-radius: 5px;
+}
+.core-dtl{
+    border: 1px solid grey;
+    border-radius: 5px;
+}
+.color1{
+   background-color: #35D29A;
+}
+.color2{
+    background-color: #329DF3;
+}
+.color3{
+    background-color: #DD5BB9;
+}
+.color4{
+    background-color: #F35C42;
+}
+.r-bar{
+    width: 86%;
+    height: 7px;
+    width: 95%;
+    height: 7px;
+    background-color: #53E086;
+    border-radius: 5px;
+}
+.m-bar{
+    width: 90%;
+    height: 7px;
+    background-color: #C288FC;
+    border-radius: 5px;
+}
+.b-bar{
+    width: 85%;
+    height: 7px;
+    background-color: #F478B9;
+    border-radius: 5px;
+    
+}
+.n-bar{
+    width: 90%;
+    height: 7px;
+    background-color: #FC9847;
+    border-radius: 5px;
+}
+.e-bar{
+    width: 90%;
+    height: 7px;
+    background-color: #53E086;
+    border-radius: 5px;
+}
+.progress{
+    height: 7px;
+    background-color: #374151;
+    width: 95%;
+}
+.st-tag{
+    color: #D1D5DB !important;
+    text-overflow: initial;
+    text-indent: 20px;
+}

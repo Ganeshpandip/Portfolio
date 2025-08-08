@@ -1,0 +1,128 @@
+.Skill-page{
+    height: fit-content;
+    background-color: black;
+}
+.text-grey{
+     color: #D1D5DB !important;
+}
+.icon-img{
+    width: 30px;
+    height: 30px;
+    background-color: rgb(102, 6, 22) !important;
+    color: pink;
+}
+.fd-icon{
+    background-color: #25C8EF;
+    color: white;
+    font-size: 30px;
+    padding: 0px 10px 10px 10px;
+    border-radius: 5px;
+
+}
+.pink{
+    background-color: #BA6BC8 ;
+   
+}
+.pink2{
+    background-color: rgb(58, 99, 211) ;
+    color: white;
+    padding: 2px;
+    border-radius: 3px;
+
+}
+.pink12{
+    background-color: rgb(182, 72, 182) ;
+    color: white;
+    padding: 2px;
+    border-radius: 3px;
+
+}
+.pink3{
+    background-color: rgb(9, 158, 9);
+    color: white;
+    padding: 2px;
+    border-radius: 3px;
+}
+.blue-bar{
+    
+    width: 75%;
+    height: 7px;
+    background-color: #37B3F2;
+    border-radius: 5px;
+}
+.blue-bar1{
+    
+    width: 95%;
+    height: 7px;
+    background-color: #37B3F2;
+    border-radius: 5px;
+}
+.blue-bar2{
+    
+    width: 90%;
+    height: 7px;
+    background-color: #37B3F2;
+    border-radius: 5px;
+}
+.skillbox{
+    padding-left: 100px;
+}
+.green{
+    background-color: #3ED78F;
+}
+.green-bar{
+    
+    width: 85%;
+    height: 7px;
+    background-color: #3ED78F;
+    border-radius: 5px;
+}
+.green-bar1{
+    
+    width: 87%;
+    height: 7px;
+    background-color: #3ED78F;
+    border-radius: 5px;
+}
+.green-bar2{
+    
+    width: 90%;
+    height: 7px;
+    background-color: #3ED78F;
+    border-radius: 5px;
+}
+.pink-bar{
+    
+    width: 75%;
+    height: 7px;
+    background-color: #BA6BC8;
+    border-radius: 5px;
+}
+.pink-bar1{
+    
+    width: 90%;
+    height: 7px;
+    background-color: #BA6BC8;
+    border-radius: 5px;
+}
+.pink-bar2{
+    
+    width: 80%;
+    height: 7px;
+    background-color: #BA6BC8;
+    border-radius: 5px;
+}
+.btn1{
+    border: 1px solid lightslategray;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.btn1:hover{
+    color: #1895A8;
+    border: 2px solid #1895A8;
+    transform: scale(1.10);
+    transition-duration: 500ms;
+
+}
